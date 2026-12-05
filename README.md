@@ -1,3 +1,5 @@
+<img width="3840" height="2160" alt="rocket render v1" src="https://github.com/user-attachments/assets/ffb94931-d7d7-42ba-8940-bceb08295a38" />
+
 # Eidos-Rocket-Model-Extraction
 
 ## Credits and Copyright
