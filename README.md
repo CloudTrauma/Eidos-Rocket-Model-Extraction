@@ -1,4 +1,5 @@
-<img width="3840" height="2160" alt="rocket render v1" src="https://github.com/user-attachments/assets/ffb94931-d7d7-42ba-8940-bceb08295a38" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/7e45da45-5da7-48f3-a42e-09d0518f1ea0" />
+
 
 # Rocket Raccoon — Marvel's Guardians of the Galaxy (2021)
 
